@@ -4,4 +4,4 @@
  
 Mark down: [Tutorial](https://www.markdowntutorial.com/)  
 
-[Course](https://github.com/Sebastian-tec/Studieteknik/wiki/Mark-down)
+[Course billeder](https://github.com/Sebastian-tec/Studieteknik/wiki/Mark-down)
