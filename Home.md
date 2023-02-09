@@ -31,3 +31,7 @@ User story for søgemaskinen H1 forløb
   * Succes: Mål sat for opgaven
   * Fejl: Ingen
  
+Case
+* [Søg på elev](https://github.com/Sebastian-tec/Studieteknik/wiki/S%C3%B8g-p%C3%A5-elev)
+* [Søg på fag](https://github.com/Sebastian-tec/Studieteknik/wiki/S%C3%B8g-p%C3%A5-fag)
+* [Søg på lærer](https://github.com/Sebastian-tec/Studieteknik/wiki/S%C3%B8g-p%C3%A5-l%C3%A6rer)
