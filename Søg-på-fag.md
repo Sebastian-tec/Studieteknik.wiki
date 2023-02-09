@@ -1,4 +1,4 @@
-## Søg på elever
+## Søg på fag
 
 #### Use case
 * Beskrivelse:
