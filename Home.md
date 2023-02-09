@@ -4,6 +4,13 @@
  
 Mark down: [Tutorial](https://www.markdowntutorial.com/)  
 
-[Course billeder](https://github.com/Sebastian-tec/Studieteknik/wiki/Mark-down)  
+[Italics & bold](https://cdn.discordapp.com/attachments/966226845437685780/1072074111091740752/image.png)
+[Headers](https://cdn.discordapp.com/attachments/966226845437685780/1072075971009708062/image.png)
+[Links](https://cdn.discordapp.com/attachments/966226845437685780/1072077851425259540/image.png)
+[Images](https://cdn.discordapp.com/attachments/966226845437685780/1072078775556263976/image.png)
+[Blockquotes](https://cdn.discordapp.com/attachments/966226845437685780/1072082200394211339/image.png)
+[Lists](https://cdn.discordapp.com/attachments/966226845437685780/1072085455039897731/image.png)
+[Paragraphs](https://cdn.discordapp.com/attachments/966226845437685780/1072085455039897731/image.png)
+[Conclusion](https://cdn.discordapp.com/attachments/966226845437685780/1072087296033169408/image.png)
 
 [My board](https://github.com/users/Sebastian-tec/projects/1)
