@@ -19,3 +19,9 @@ Softwareudviklingsmodel
 * Agile
 * Vanfaldsmodellen
 * Vandfaldsmodellen
+
+User story for søgemaskinen H1 forløb
+* Mål: Give bruger overblik over elever under enkelte fag
+* Initiering: 
+  * Primær: Lærer  
+  * Sekundær: Elever
