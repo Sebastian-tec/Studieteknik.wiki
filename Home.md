@@ -25,3 +25,9 @@ User story for søgemaskinen H1 forløb
 * Initiering: 
   * Primær: Lærer  
   * Sekundær: Elever
+* Beskrivelse: Vis elever fra hvert fag
+* Begrænsning: Valg af fag, hele navnet skal skrives
+* Slutresultat:
+  * Succes: Mål sat for opgaven
+  * Fejl: Ingen
+ 
