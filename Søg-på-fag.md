@@ -3,4 +3,6 @@
 #### Use case
 * Beskrivelse:
   * Find alle elever under et specifikt fag
-![fag](https://user-images.githubusercontent.com/111432890/217762240-683cc960-4500-4dbf-ab10-8d7fde94a97e.png)
+
+
+![fag](https://user-images.githubusercontent.com/111432890/217763002-e897bc70-0c68-4d76-b909-cb7472678c8d.png)
