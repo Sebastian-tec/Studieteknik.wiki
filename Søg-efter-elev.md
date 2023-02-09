@@ -4,7 +4,7 @@
 * Beskrivelse:
   * Find alle fag og tilhørende lærer under elev
 
-![lærer](https://user-images.githubusercontent.com/111432890/217772272-5a12f2bd-dbe4-45a3-9bab-ac0aa925c57e.png)
+![elev](https://user-images.githubusercontent.com/111432890/217773329-1c9fe299-8ba6-4e39-b4a7-ca4eb22e26a2.png)
 
 
 Wireframe:  
