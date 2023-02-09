@@ -16,8 +16,8 @@ Mark down: [Tutorial](https://www.markdowntutorial.com/)
 [My board](https://github.com/users/Sebastian-tec/projects/1)
 
 Softwareudviklingsmodel
+* Vandfaldsmodellen
 * Agile
-* Vanfaldsmodellen
 * Vandfaldsmodellen
 
 User story for søgemaskinen H1 forløb
