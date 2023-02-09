@@ -1,4 +1,4 @@
-## Søg på elever
+## Søg på elev
 
 #### Use case
 * Beskrivelse:
